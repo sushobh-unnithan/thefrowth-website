@@ -97,8 +97,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .tn-links{display:flex;align-items:center;gap:28px}
 .tn-links a{font-family:'Outfit',Arial,sans-serif;font-weight:600;font-size:16px;color:#564138;text-decoration:none;padding:8px 0}
 .tn-links a:not(.tn-cta):hover{text-decoration:underline;text-underline-offset:5px}
-.tn-links .tn-cta{background:#564138;color:#EFF7FF;padding:10px 20px;border-radius:999px}
-.tn-links .tn-cta:hover{background:#3A2B24}
+.tn-links .tn-cta{background:#FFDF3E;color:#564138;padding:10px 20px;border-radius:999px}
+.tn-links .tn-cta:hover{background:#564138;color:#FFDF3E}
 .tn-links a:focus-visible,.dots button:focus-visible{outline:3px solid #2E86AB;outline-offset:3px}
 @media (max-width:640px){.tn-links a:not(.tn-cta){display:none}}
 .dots{position:fixed;right:18px;top:50%;transform:translateY(-50%);z-index:60;display:flex;flex-direction:column;gap:14px}
@@ -107,7 +107,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .dots button.on{background:#564138}
 .dots.past{opacity:0;pointer-events:none}
 .dots{transition:opacity .3s}
-#contact{scroll-margin-top:80px}.num{display:inline-grid;place-items:center;width:1.9em;height:1.9em;margin-left:.35em;border-radius:50%;background:#FFDF3E;color:#564138;font-weight:700;vertical-align:middle}.hl-s{background:linear-gradient(transparent 55%,#FFDF3E 55%,#FFDF3E 95%,transparent 95%);padding:0 .1em;font-weight:700}.hl{text-decoration:none;background:linear-gradient(transparent 58%,#FFDF3E 58%,#FFDF3E 92%,transparent 92%);padding:0 .08em;transition:background-size .3s}.hl:hover,.hl:focus-visible{background:linear-gradient(transparent 8%,#FFDF3E 8%,#FFDF3E 92%,transparent 92%)}.mgrid{display:flex!important;grid-template-columns:none!important;gap:36px!important;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:12px 4px 20px;scrollbar-width:none;-webkit-overflow-scrolling:touch}.mgrid::-webkit-scrollbar{display:none}.mgrid article{flex:0 0 clamp(260px,27vw,340px);scroll-snap-align:start;align-items:center;text-align:center}.mgrid .mvw{width:min(100%,300px)}.mvhint{display:none!important}.mhint{margin:0;font-family:"Space Mono",monospace;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#564138;opacity:.75}.mnav{display:flex;justify-content:center;gap:14px;margin-top:4px}.mnav button{width:52px;height:52px;border-radius:50%;border:2px solid #564138;background:transparent;color:#564138;display:grid;place-items:center;cursor:pointer;transition:background .25s,color .25s,opacity .25s}.mnav button:hover:not([disabled]),.mnav button:focus-visible{background:#564138;color:#EFF7FF}.mnav button:focus-visible{outline:3px solid #2E86AB;outline-offset:3px}.mnav button[disabled]{opacity:.3;cursor:default}@media (max-width:760px){.mgrid{gap:20px!important;scroll-padding-left:12vw;padding-left:12vw;padding-right:12vw;margin:0 -24px}.mgrid article{flex-basis:76vw;scroll-snap-align:center}}.steam{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:3}.wisp{position:absolute;left:-60vw;width:60vw;border-radius:50%;opacity:0;background:radial-gradient(ellipse at center,rgba(255,255,255,.95) 0%,rgba(255,255,255,.7) 30%,rgba(160,145,135,.12) 52%,rgba(160,145,135,0) 70%);filter:blur(16px);transform:rotate(var(--rot,0deg));animation:steam 5.2s cubic-bezier(.35,.1,.3,1) both}@keyframes steam{0%{opacity:0;translate:0 0;scale:.7 .8}18%{opacity:.85}65%{opacity:.65}100%{opacity:0;translate:175vw -50px;scale:1.5 1.25}}@media (prefers-reduced-motion:reduce){.steam{display:none}}.tbl-p1{position:relative}.cue{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);z-index:4;display:flex;flex-direction:column;align-items:center;gap:8px;font-family:"Space Mono",monospace;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#564138;text-decoration:none;opacity:.8}.cue:hover{opacity:1;color:#F24236;text-decoration:none}.cue i{display:block;width:11px;height:11px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);animation:cueb 1.6s ease-in-out infinite}@keyframes cueb{0%,100%{translate:0 0}50%{translate:0 7px}}.more-hint{margin:64px 0 0;text-align:center;font-family:"Space Mono",monospace;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#564138;opacity:.75;display:flex;align-items:center;justify-content:center;gap:12px}.more-hint i{display:inline-block;width:10px;height:10px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(-45deg);animation:cuer 1.6s ease-in-out infinite}@keyframes cuer{0%,100%{translate:0 0}50%{translate:6px 0}}@media (prefers-reduced-motion:reduce){.cue i,.more-hint i{animation:none}}.steps>div{transition:transform .35s cubic-bezier(.2,.7,.3,1),filter .35s;will-change:transform}.steps>div:hover{transform:translateY(-10px);filter:drop-shadow(0 14px 12px rgba(86,65,56,.18))}@media (prefers-reduced-motion:reduce){.steps>div,.steps>div:hover{transition:none;transform:none}}#faq summary{transition:color .2s}#faq summary:hover,#faq summary:focus-visible{color:#F24236}#auditForm{position:relative}#auditForm button[disabled]{opacity:.6;cursor:wait}
+.cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}.say-hi{color:#564138;font-weight:700;font-size:17px;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}.say-hi:hover{color:#F24236}.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}.ff{display:flex;flex-direction:column;gap:8px;font-weight:700;font-size:16px}.ff .opt{font-weight:400;opacity:.7}.fi{font:inherit;font-weight:400;font-size:17px;color:inherit;background:transparent;padding:14px 16px;border:2px solid currentColor;border-radius:14px;min-height:48px;box-sizing:border-box;width:100%}.fi::placeholder{color:inherit;opacity:.45}textarea.fi{resize:vertical}select.fi option{color:#564138}.sbtn{font:inherit;font-weight:700;font-size:18px;padding:18px 28px;border-radius:999px;min-height:52px;border:0;background:#564138;color:#EFF7FF}.fstatus{margin:0;font-size:16px;line-height:1.5;min-height:1px}.eyebrow{margin:0;font-family:"Space Mono",monospace;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}#tasting{padding:24px 32px 112px;color:#564138}.tasting-in{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center}.tasting-copy{display:flex;flex-direction:column;gap:18px}#tasting-title{margin:0;font-family:'Bricolage Grotesque','Outfit',Arial,sans-serif;font-weight:800;font-size:clamp(48px,6vw,96px);line-height:.9;letter-spacing:-0.05em}.lede{margin:0;font-size:20px;line-height:1.55}.ticketcard{position:relative;background:#fff;border-radius:4px 4px 0 0;box-shadow:0 2px 2px rgba(0,0,0,.06),0 26px 40px -22px rgba(86,65,56,.45);transform:rotate(-.6deg);margin-bottom:12px}.ticketcard::after{content:"";position:absolute;left:0;right:0;bottom:-11px;height:12px;background:linear-gradient(-45deg,transparent 8px,#fff 0) 0 0/16px 12px repeat-x,linear-gradient(45deg,transparent 8px,#fff 0) 0 0/16px 12px repeat-x}.tc-head{display:flex;justify-content:space-between;gap:12px;padding:16px 28px;border-bottom:2px dashed rgba(86,65,56,.35);font-family:"Space Mono",monospace;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}.tc-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;padding:28px}.tc-label{margin:0 0 12px;font-family:"Space Mono",monospace;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;opacity:.75}.tc-list ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;font-size:17px;line-height:1.4}.tc-list li{display:flex;gap:10px}.tc-list li span{font-family:"Space Mono",monospace;font-weight:700;background:#FFDF3E;padding:0 6px;border-radius:4px;height:fit-content;white-space:nowrap}#tastingForm{display:flex;flex-direction:column;gap:16px;color:#564138}#contact{background:#564138;color:#EFF7FF;padding:112px 32px 120px;scroll-margin-top:64px}.contact-in{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:start}.contact-copy{display:flex;flex-direction:column;gap:22px}#contact-title{margin:0;font-family:'Bricolage Grotesque','Outfit',Arial,sans-serif;font-weight:800;font-size:clamp(56px,7.4vw,120px);line-height:.88;letter-spacing:-0.05em;color:#EFF7FF}.big-mail{font-family:'Bricolage Grotesque','Outfit',Arial,sans-serif;font-weight:700;font-size:clamp(26px,3vw,40px);color:#564138;background:#FFDF3E;padding:4px 14px;border-radius:8px;text-decoration:none;width:fit-content;max-width:100%;overflow-wrap:anywhere}.big-mail:hover,.big-mail:focus-visible{background:#EFF7FF}.area{margin:0;font-size:16px;line-height:1.5;opacity:.85}#contactForm{display:flex;flex-direction:column;gap:16px;color:#EFF7FF}#contactForm .sbtn{background:#FFDF3E;color:#564138}#contactForm .btn::before{background:#EFF7FF}#contactForm .fi:focus-visible,#tastingForm .fi:focus-visible{outline:3px solid #FFDF3E;outline-offset:2px}@media (max-width:900px){.tasting-in,.contact-in{grid-template-columns:1fr;gap:36px}.tc-body{grid-template-columns:1fr}}@media (max-width:540px){#tasting{padding:16px 20px 88px}#contact{padding:80px 20px 88px}.tc-head{padding:14px 18px}.tc-body{padding:20px 18px}.ticketcard{transform:none}}#contact{scroll-margin-top:80px}.num{display:inline-grid;place-items:center;width:1.9em;height:1.9em;margin-left:.35em;border-radius:50%;background:#FFDF3E;color:#564138;font-weight:700;vertical-align:middle}.hl-s{background:linear-gradient(transparent 55%,#FFDF3E 55%,#FFDF3E 95%,transparent 95%);padding:0 .1em;font-weight:700}.hl{text-decoration:none;background:linear-gradient(transparent 58%,#FFDF3E 58%,#FFDF3E 92%,transparent 92%);padding:0 .08em;transition:background-size .3s}.hl:hover,.hl:focus-visible{background:linear-gradient(transparent 8%,#FFDF3E 8%,#FFDF3E 92%,transparent 92%)}.mgrid{display:flex!important;grid-template-columns:none!important;gap:36px!important;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:12px 4px 20px;scrollbar-width:none;-webkit-overflow-scrolling:touch}.mgrid::-webkit-scrollbar{display:none}.mgrid article{flex:0 0 clamp(260px,27vw,340px);scroll-snap-align:start;align-items:center;text-align:center}.mgrid .mvw{width:min(100%,300px)}.mvhint{display:none!important}.mhint{margin:0;font-family:"Space Mono",monospace;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#564138;opacity:.75}.mnav{display:flex;justify-content:center;gap:14px;margin-top:4px}.mnav button{width:52px;height:52px;border-radius:50%;border:2px solid #564138;background:transparent;color:#564138;display:grid;place-items:center;cursor:pointer;transition:background .25s,color .25s,opacity .25s}.mnav button:hover:not([disabled]),.mnav button:focus-visible{background:#564138;color:#EFF7FF}.mnav button:focus-visible{outline:3px solid #2E86AB;outline-offset:3px}.mnav button[disabled]{opacity:.3;cursor:default}@media (max-width:760px){.mgrid{gap:20px!important;scroll-padding-left:12vw;padding-left:12vw;padding-right:12vw;margin:0 -24px}.mgrid article{flex-basis:76vw;scroll-snap-align:center}}.steam{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:3}.wisp{position:absolute;left:-60vw;width:60vw;border-radius:50%;opacity:0;background:radial-gradient(ellipse at center,rgba(255,255,255,.95) 0%,rgba(255,255,255,.7) 30%,rgba(160,145,135,.12) 52%,rgba(160,145,135,0) 70%);filter:blur(16px);transform:rotate(var(--rot,0deg));animation:steam 5.2s cubic-bezier(.35,.1,.3,1) both}@keyframes steam{0%{opacity:0;translate:0 0;scale:.7 .8}18%{opacity:.85}65%{opacity:.65}100%{opacity:0;translate:175vw -50px;scale:1.5 1.25}}@media (prefers-reduced-motion:reduce){.steam{display:none}}.tbl-p1{position:relative}.cue{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);z-index:4;display:flex;flex-direction:column;align-items:center;gap:8px;font-family:"Space Mono",monospace;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#564138;text-decoration:none;opacity:.8}.cue:hover{opacity:1;color:#F24236;text-decoration:none}.cue i{display:block;width:11px;height:11px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);animation:cueb 1.6s ease-in-out infinite}@keyframes cueb{0%,100%{translate:0 0}50%{translate:0 7px}}.more-hint{margin:64px 0 0;text-align:center;font-family:"Space Mono",monospace;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#564138;opacity:.75;display:flex;align-items:center;justify-content:center;gap:12px}.more-hint i{display:inline-block;width:10px;height:10px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(-45deg);animation:cuer 1.6s ease-in-out infinite}@keyframes cuer{0%,100%{translate:0 0}50%{translate:6px 0}}@media (prefers-reduced-motion:reduce){.cue i,.more-hint i{animation:none}}.steps>div{transition:transform .35s cubic-bezier(.2,.7,.3,1),filter .35s;will-change:transform}.steps>div:hover{transform:translateY(-10px);filter:drop-shadow(0 14px 12px rgba(86,65,56,.18))}@media (prefers-reduced-motion:reduce){.steps>div,.steps>div:hover{transition:none;transform:none}}#faq summary{transition:color .2s}#faq summary:hover,#faq summary:focus-visible{color:#F24236}.fs-form{position:relative}.fs-form button[disabled]{opacity:.6;cursor:wait}
 @media (min-width:761px){.tbl:not(.on) #plate{padding-top:40px!important;padding-bottom:40px!important;gap:28px!important;transform-origin:50% 0}.tbl:not(.on) #plate > div{gap:28px!important}.tbl:not(.on) #plate-title{font-size:clamp(56px,6vw,96px)!important}.tbl:not(.on) .tks{gap:30px 26px!important}.tbl:not(.on) .tk{min-height:150px}.tbl:not(.on) .tk p{font-size:26px!important}}@media (min-width:761px){.hz:not(.on) #menu{padding:36px 32px 40px!important;transform-origin:50% 0}.hz:not(.on) #menu > div{gap:26px!important}.hz:not(.on) #services-title{font-size:clamp(56px,6vw,96px)!important}.hz:not(.on) .mgrid article{align-items:center;text-align:center;gap:12px!important}.hz:not(.on) .mgrid h3{font-size:22px!important}.hz:not(.on) .mgrid p{font-size:16px!important;max-width:34ch;margin-left:auto!important;margin-right:auto!important}.hz:not(.on) .cocktail{width:clamp(220px,24vw,400px)!important;left:calc(-1 * clamp(70px,7vw,130px))!important;top:-20px!important}}@media (max-width:640px){.dots{display:none}}@media (max-width:760px){.tbl:not(.on) .hero-plate{min-height:0!important;padding:0 0 56px}.tbl:not(.on) .plate{position:relative!important;top:auto!important;left:auto!important;transform:none!important;animation:none!important;width:min(520px,94vw)!important;margin:-8px auto 0;display:block}.tbl:not(.on) .hero-copy{padding-bottom:24px!important}}
 @media (prefers-reduced-motion:reduce){.breeze .tk{animation:none}}</style>
 </head>
@@ -119,7 +119,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 
 
 
-<nav class="topnav" aria-label="Main"><a class="tn-logo" href="#top" data-go="0">Frowth</a><div class="tn-links"><a href="#menu" data-go="2">Services</a><a href="#how" data-go="3">How it works</a><a href="#contact" data-go="contact">Contact</a><a class="tn-cta" href="#contact" data-go="contact">Book audit</a></div></nav>
+<nav class="topnav" aria-label="Main"><a class="tn-logo" href="#top" data-go="0">Frowth</a><div class="tn-links"><a href="#menu" data-go="2">Services</a><a href="#how" data-go="3">How it works</a><a href="#contact" data-go="contact">Contact</a><a class="tn-cta" href="#tasting" data-go="tasting">Free tasting</a></div></nav>
 <nav class="dots" aria-label="Slides"><button type="button" data-go="0" aria-label="Go to the start"></button><button type="button" data-go="1" aria-label="Go to Sound familiar"></button><button type="button" data-go="2" aria-label="Go to On the menu"></button><button type="button" data-go="3" aria-label="Go to How it works"></button></nav>
 <main id="main">
 <div id="tbl" class="tbl"><div class="tbl-stick"><div class="tbl-world" id="tblWorld"><div class="tbl-cloth" aria-hidden="true"></div><div class="tbl-p1" id="tblP1"><a class="cue" href="#plate" data-go="1" aria-label="Scroll to see more"><span>Scroll</span><i aria-hidden="true"></i></a>
@@ -134,7 +134,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 <h1 id="heroTitle" style="margin: 0; width: min(100%, 640px); font-family: 'Bricolage Grotesque', 'Outfit', Arial, sans-serif; text-align: left; color: #564138"><span data-fit="" style="display: block; white-space: nowrap; font-weight: 800; font-size: clamp(72px, 9vw, 140px); line-height: 0.8">Too much</span><span data-fit="" style="display: block; white-space: nowrap; font-weight: 400; font-size: clamp(40px, 5vw, 80px); line-height: 0.96">on your plate?</span><span data-fit="" style="display: block; white-space: nowrap; font-weight: 800; font-size: clamp(36px, 4.4vw, 66px); line-height: 0.9; color: #F24236">Hand some over.</span></h1>
 <p style="margin: 0; width: min(100%, 640px); font-size: 21px; line-height: 1.5; color: #564138; text-wrap: pretty">You run the restaurant, not a marketing agency. Pick the tickets you're tired of and we'll take them off your rail.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 14px; align-items: center">
-<a href="#contact" class="btn btn-w" style="background: #564138; color: #EFF7FF; text-decoration: none; font-weight: 700; font-size: 18px; padding: 18px 30px; border-radius: 999px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 12px">Book a free growth audit<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<div class="cta-row"><a href="#tasting" data-go="tasting" class="btn btn-w" style="background: #564138; color: #EFF7FF; text-decoration: none; font-weight: 700; font-size: 18px; padding: 18px 30px; border-radius: 999px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 12px">Book a free tasting<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a><a class="say-hi" href="#contact" data-go="contact">or just say hello</a></div>
 </div>
 </div>
 <div class="hero-plate" id="heroPlate" style="flex: 1 1 460px; min-width: 0; min-height: 800px; position: relative">
@@ -158,7 +158,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 <div class="tk" role="listitem" style="--i: 7"><p style="margin: 0; color: var(--t, #564138); font-family: 'Caveat', 'Comic Sans MS', cursive; font-weight: 700; font-size: 29px; line-height: 1.08">Your regulars stopped coming. Nobody noticed.</p></div>
 <div class="tk" role="listitem" style="--i: 8"><p style="margin: 0; color: var(--t, #564138); font-family: 'Caveat', 'Comic Sans MS', cursive; font-weight: 700; font-size: 29px; line-height: 1.08">Google says you're closed on Mondays. You're not.</p></div>
 </div>
-<p style="margin: 0; font-family: 'Bricolage Grotesque', 'Outfit', Arial, sans-serif; font-weight: 800; font-size: clamp(30px, 3.2vw, 44px); line-height: 1.05; letter-spacing: -0.03em; text-align: center">Every one of these? <a href="#contact" data-go="contact" class="hl" style="color: #564138">Leave it to us.</a></p>
+<p style="margin: 0; font-family: 'Bricolage Grotesque', 'Outfit', Arial, sans-serif; font-weight: 800; font-size: clamp(30px, 3.2vw, 44px); line-height: 1.05; letter-spacing: -0.03em; text-align: center">Every one of these? <a href="#tasting" data-go="tasting" class="hl" style="color: #564138">Leave it to us.</a></p>
 </div>
 </section>
 </div></div></div></div></div>
@@ -214,6 +214,35 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 </section>
 </div></div></div></div>
 
+<section id="tasting" aria-labelledby="tasting-title">
+<div class="tasting-in">
+<div class="tasting-copy">
+<p class="eyebrow">Free tasting</p>
+<h2 id="tasting-title">Taste before you order.</h2>
+<p class="lede">Before you sign up for anything, we&rsquo;ll look at how diners find you online and tell you the three fixes we&rsquo;d make first. Free, and no contract.</p>
+</div>
+<div class="ticketcard">
+<div class="tc-head"><span>Order no. 001</span><span>Free tasting</span></div>
+<div class="tc-body">
+<div class="tc-list"><p class="tc-label">What we check</p><ul>
+<li><span>1 x</span> Google profile and reviews</li>
+<li><span>1 x</span> Website and online menu</li>
+<li><span>1 x</span> Instagram and Facebook</li>
+<li><span>1 x</span> Whether ChatGPT and Google&rsquo;s AI recommend you</li>
+<li><span>1 x</span> Your top three fixes, in plain English</li>
+</ul></div>
+<form id="tastingForm" class="fs-form" action="https://formsubmit.co/thefrowth@gmail.com" method="POST" data-ok="&lt;strong&gt;Thanks, your tasting is on the rail.&lt;/strong&gt; We&rsquo;ll be in touch soon." data-sent="Request sent"><input type="hidden" name="_subject" value="New tasting request from the Frowth website"><input type="hidden" name="_template" value="table"><input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp">
+<label class="ff">Your name<input type="text" name="name" autocomplete="name" required class="fi"></label>
+<label class="ff">Venue name<input type="text" name="venue" autocomplete="organization" required class="fi"></label>
+<label class="ff">Google Maps link <span class="opt">(optional)</span><input type="url" name="google_maps" inputmode="url" placeholder="Paste your listing link" class="fi"></label>
+<label class="ff">Email<input type="email" name="email" autocomplete="email" required class="fi"></label>
+<button type="submit" class="btn sbtn">Book my free tasting</button>
+<p class="fstatus" role="status" aria-live="polite"></p></form>
+</div>
+</div>
+</div>
+</section>
+
 <section aria-label="What owners say" style="padding: 0 32px 96px">
 <div style="max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px">
 <figure style="margin: 0; background: transparent; border: 3px solid #564138; border-radius: 32px; padding: 40px; display: flex; flex-direction: column; gap: 18px">
@@ -232,7 +261,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 <h2 id="faq-title" style="flex: 1 1 280px; margin: 0; font-family: 'Bricolage Grotesque', 'Outfit', Arial, sans-serif; font-weight: 800; font-size: clamp(40px, 4.6vw, 60px); line-height: 1; letter-spacing: -0.04em">Questions owners ask</h2>
 <div style="flex: 2 1 560px; min-width: 0; border-top: 3px solid #564138">
 <details style="border-bottom: 1px solid #564138; padding: 22px 0"><summary style="cursor: pointer; font-family: 'Bricolage Grotesque', 'Outfit', Arial, sans-serif; font-weight: 700; font-size: 22px; line-height: 1.3">What does a restaurant marketing agency actually do?</summary><p style="margin: 12px 0 0; font-size: 17px; line-height: 1.6; max-width: 46em">We handle the marketing jobs that pile up while you're running service: getting you found on Google, keeping your socials and photos fresh, running ads, and bringing past guests back. You stay in the kitchen.</p></details>
-<details style="border-bottom: 1px solid #564138; padding: 22px 0"><summary style="cursor: pointer; font-family: 'Bricolage Grotesque', 'Outfit', Arial, sans-serif; font-weight: 700; font-size: 22px; line-height: 1.3">Where should a small restaurant start?</summary><p style="margin: 12px 0 0; font-size: 17px; line-height: 1.6; max-width: 46em">Usually with the basics that cost little and work fast: an up-to-date Google profile, a menu that loads on a phone, good photos and replies to reviews. Your free audit shows which of these will help you most.</p></details>
+<details style="border-bottom: 1px solid #564138; padding: 22px 0"><summary style="cursor: pointer; font-family: 'Bricolage Grotesque', 'Outfit', Arial, sans-serif; font-weight: 700; font-size: 22px; line-height: 1.3">Where should a small restaurant start?</summary><p style="margin: 12px 0 0; font-size: 17px; line-height: 1.6; max-width: 46em">Usually with the basics that cost little and work fast: an up-to-date Google profile, a menu that loads on a phone, good photos and replies to reviews. Your free tasting shows which of these will help you most.</p></details>
 <details style="border-bottom: 1px solid #564138; padding: 22px 0"><summary style="cursor: pointer; font-family: 'Bricolage Grotesque', 'Outfit', Arial, sans-serif; font-weight: 700; font-size: 22px; line-height: 1.3">How do email and text messages bring guests back?</summary><p style="margin: 12px 0 0; font-size: 17px; line-height: 1.6; max-width: 46em">When someone hasn't visited in a while, they get a friendly note, a new dish or a small offer. Most guests just need a reminder, and it costs far less than finding a new one.</p></details>
 <details style="border-bottom: 1px solid #564138; padding: 22px 0"><summary style="cursor: pointer; font-family: 'Bricolage Grotesque', 'Outfit', Arial, sans-serif; font-weight: 700; font-size: 22px; line-height: 1.3">What is AEO?</summary><p style="margin: 12px 0 0; font-size: 17px; line-height: 1.6; max-width: 46em">AEO, or answer engine optimization, is about showing up when people ask AI assistants like ChatGPT or Google’s AI for a recommendation. It works alongside SEO, and it’s becoming part of how diners choose where to eat.</p></details>
 <details style="border-bottom: 1px solid #564138; padding: 22px 0"><summary style="cursor: pointer; font-family: 'Bricolage Grotesque', 'Outfit', Arial, sans-serif; font-weight: 700; font-size: 22px; line-height: 1.3">Why use one agency for everything?</summary><p style="margin: 12px 0 0; font-size: 17px; line-height: 1.6; max-width: 46em">Your ads, socials, reviews and email all work together, and you have one contact and one monthly report instead of four freelancers to chase.</p></details>
@@ -242,22 +271,21 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 </section>
 
 
-<section id="contact" style="padding: 24px 32px 112px">
-<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 56px; align-items: flex-start">
-<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
-<h2 style="margin: 0; font-family: 'Bricolage Grotesque', 'Outfit', Arial, sans-serif; font-weight: 800; font-size: clamp(48px, 6.4vw, 88px); line-height: 0.9; letter-spacing: -0.045em">Ready to hand some over?</h2>
-<p style="margin: 0; font-size: 20px; line-height: 1.55; color: #564138"><span class="hl-s">Book a free growth audit.</span> We'll show you where guests are slipping away and what we'd fix first.</p>
-<p style="margin: 0; font-family: 'Space Mono', monospace; font-size: 16px; font-weight: 700"><a href="mailto:thefrowth@gmail.com">thefrowth@gmail.com</a></p>
-<p style="margin: 0; font-size: 16px; line-height: 1.5">Serving restaurants in Langley, Surrey, Abbotsford, Burnaby and Vancouver, BC.</p>
+<section id="contact" aria-labelledby="contact-title">
+<div class="contact-in">
+<div class="contact-copy">
+<h2 id="contact-title">Hungry for more? Let&rsquo;s talk.</h2>
+<p class="lede">Questions about pricing, a partnership, or just want to chat before you commit? Send us a note.</p>
+<a class="big-mail" href="mailto:thefrowth@gmail.com">thefrowth@gmail.com</a>
+<p class="area">Serving restaurants in Langley, Surrey, Abbotsford, Burnaby and Vancouver, BC.</p>
 </div>
-<form id="auditForm" action="https://formsubmit.co/thefrowth@gmail.com" method="POST" style="flex: 1 1 440px; min-width: 0; background: transparent; border: 3px solid #564138; border-radius: 32px; padding: 36px; display: flex; flex-direction: column; gap: 18px"><input type="hidden" name="_subject" value="New growth audit request from the Frowth website"><input type="hidden" name="_template" value="table"><input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0">
-<label style="display: flex; flex-direction: column; gap: 8px; font-weight: 700; font-size: 16px">Your name<input type="text" name="name" autocomplete="name" required style="font: inherit; font-weight: 400; font-size: 17px; color: #564138; background: transparent; padding: 14px 16px; border: 2px solid #564138; border-radius: 14px; min-height: 48px; box-sizing: border-box"></label>
-<label style="display: flex; flex-direction: column; gap: 8px; font-weight: 700; font-size: 16px">Venue name<input type="text" name="venue" autocomplete="organization" style="font: inherit; font-weight: 400; font-size: 17px; color: #564138; background: transparent; padding: 14px 16px; border: 2px solid #564138; border-radius: 14px; min-height: 48px; box-sizing: border-box"></label>
-<label style="display: flex; flex-direction: column; gap: 8px; font-weight: 700; font-size: 16px">Email<input type="email" name="email" autocomplete="email" required style="font: inherit; font-weight: 400; font-size: 17px; color: #564138; background: transparent; padding: 14px 16px; border: 2px solid #564138; border-radius: 14px; min-height: 48px; box-sizing: border-box"></label>
-<label style="display: flex; flex-direction: column; gap: 8px; font-weight: 700; font-size: 16px">What do you run?<select name="type" style="font: inherit; font-weight: 400; font-size: 17px; color: #564138; background: transparent; padding: 14px 16px; border: 2px solid #564138; border-radius: 14px; min-height: 48px; background: transparent; box-sizing: border-box"><option>Restaurant</option><option>Café or bakery</option><option>Food truck</option><option>Group of restaurants</option><option>Something else</option></select></label>
-<label style="display: flex; flex-direction: column; gap: 8px; font-weight: 700; font-size: 16px">Which ticket should we take first?<textarea name="message" rows="3" style="font: inherit; font-weight: 400; font-size: 17px; color: #564138; background: transparent; padding: 14px 16px; border: 2px solid #564138; border-radius: 14px; resize: vertical; box-sizing: border-box"></textarea></label>
-<button type="submit" class="btn" style="font: inherit; background: #564138; color: #EFF7FF; border: 0; font-weight: 700; font-size: 18px; padding: 18px 28px; border-radius: 999px; min-height: 52px">Book my free audit</button>
-<p id="formStatus" role="status" aria-live="polite" style="margin: 0; font-size: 16px; line-height: 1.5; min-height: 1px"></p></form>
+<form id="contactForm" class="fs-form" action="https://formsubmit.co/thefrowth@gmail.com" method="POST" data-ok="&lt;strong&gt;Thanks, message received.&lt;/strong&gt; We&rsquo;ll get back to you soon." data-sent="Message sent"><input type="hidden" name="_subject" value="New message from the Frowth website"><input type="hidden" name="_template" value="table"><input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp">
+<label class="ff">Your name<input type="text" name="name" autocomplete="name" required class="fi"></label>
+<label class="ff">Email<input type="email" name="email" autocomplete="email" required class="fi"></label>
+<label class="ff">What&rsquo;s it about?<select name="topic" class="fi"><option>A question</option><option>Pricing</option><option>Partnership</option><option>Something else</option></select></label>
+<label class="ff">Message<textarea name="message" rows="4" required class="fi"></textarea></label>
+<button type="submit" class="btn sbtn">Send message</button>
+<p class="fstatus" role="status" aria-live="polite"></p></form>
 </div>
 </section>
 
@@ -297,31 +325,34 @@ window.addEventListener('resize', update);
 update();
 }
 setupForm(tries = 0) {
-const f = document.getElementById('auditForm');
-if (!f) { if (tries < 20) this.formT = setTimeout(() => this.setupForm(tries + 1), 150); return; }
+const forms = Array.from(document.querySelectorAll('form.fs-form'));
+if (!forms.length) { if (tries < 20) this.formT = setTimeout(() => this.setupForm(tries + 1), 150); return; }
+forms.forEach((f) => {
 if (f.dataset.wired) return; f.dataset.wired = '1';
-const status = document.getElementById('formStatus');
+const status = f.querySelector('.fstatus');
 const btn = f.querySelector('button[type="submit"]');
-const say = (html, err) => { if (status) { status.innerHTML = html; status.style.color = err ? '#F24236' : '#564138'; } };
+const label = btn ? btn.textContent : '';
+const say = (html, err) => { if (status) { status.innerHTML = html; status.style.color = err ? '#F24236' : ''; } };
 f.addEventListener('submit', (e) => {
 e.preventDefault();
 if (f._honey && f._honey.value) return;
 const data = {};
 new FormData(f).forEach((v, k) => { if (k !== '_honey') data[k] = v; });
 data._replyto = data.email || '';
-if (btn) { btn.disabled = true; btn.dataset.label = btn.textContent; btn.textContent = 'Sending...'; }
+if (btn) { btn.disabled = true; btn.textContent = 'Sending...'; }
 say('');
 fetch('https://formsubmit.co/ajax/thefrowth@gmail.com', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) })
 .then((r) => r.json().then((j) => ({ ok: r.ok, j })))
 .then(({ ok, j }) => {
 if (!ok || (j && String(j.success) === 'false')) throw new Error((j && j.message) || 'failed');
 f.reset();
-if (btn) { btn.textContent = 'Request sent'; }
-say('<strong>Thanks, it\u2019s on the rail.</strong> We\u2019ll be in touch soon.');
+if (btn) { btn.textContent = f.dataset.sent || 'Sent'; setTimeout(() => { btn.disabled = false; btn.textContent = label; }, 6000); }
+say(f.dataset.ok || 'Thanks.');
 })
 .catch(() => {
-if (btn) { btn.disabled = false; btn.textContent = btn.dataset.label || 'Book my free audit'; }
-say('That didn\u2019t go through. Please try again, or email us at <a href="mailto:thefrowth@gmail.com">thefrowth@gmail.com</a>.', true);
+if (btn) { btn.disabled = false; btn.textContent = label; }
+say('That didn’t go through. Please try again, or email us at <a href="mailto:thefrowth@gmail.com">thefrowth@gmail.com</a>.', true);
+});
 });
 });
 }
@@ -342,7 +373,7 @@ return [0, g('plate'), g('menu'), g('how')].map((e, i) => (i === 0 || !e ? 0 : M
 }
 jumpTo(go) {
 let y;
-if (go === 'contact') { const c = document.getElementById('contact'); y = c ? this.docTop(c) - 72 : 0; }
+if (isNaN(+go)) { const c = document.getElementById(go); y = c ? this.docTop(c) - 64 : 0; }
 else y = this.stops()[+go] || 0;
 this.jumping = true;
 const html = document.documentElement, prev = html.style.scrollBehavior;
