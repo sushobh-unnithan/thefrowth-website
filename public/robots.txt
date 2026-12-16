@@ -1,0 +1,8 @@
+# Frowth Restaurant Marketing
+# All search engines and AI assistants are welcome to read this site.
+
+User-agent: *
+Allow: /
+Disallow: /404.html
+
+Sitemap: https://thefrowth.com/sitemap.xml
