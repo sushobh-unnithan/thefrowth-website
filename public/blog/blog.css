@@ -105,3 +105,6 @@ footer p{margin:0;font-size:15px;opacity:.9}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 .cta-link{font-weight:700;text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:3px;text-underline-offset:4px;transition:color .2s}.cta-link:hover{color:var(--red)}
 .post{padding-bottom:var(--S)}
+
+.post-art{margin:28px auto 8px;max-width:760px}
+.post-art img{display:block;width:100%;height:auto}
