@@ -107,4 +107,4 @@ footer p{margin:0;font-size:15px;opacity:.9}
 .post{padding-bottom:var(--S)}
 
 .post-art{margin:28px auto 8px;max-width:760px}
-.post-art img{display:block;width:100%;height:auto}
+.post-art img,.post-art svg{display:block;width:100%;height:auto}
