@@ -110,3 +110,6 @@ footer p{margin:0;font-size:15px;opacity:.9}
 .post-art img,.post-art svg{display:block;width:100%;height:auto}
 .card .thumb{grid-column:1/-1;display:block;background:#F3EEE6;border-radius:12px;padding:12px 16px 0;margin:-8px -12px 4px;overflow:hidden}.card .thumb img{display:block;width:100%;max-width:500px;height:auto;margin:0 auto}
 .tn-logo,.ft-logo{align-items:center}.tn-logo img,.ft-logo img{height:1.32em;width:auto;margin:0;transform:none}.lg-sep{flex:none;width:2px;height:1.1em;margin:0 .55em 0 .5em;background:currentColor;opacity:.45;border-radius:1px}
+html body .tn-logo,html body .ft-logo{text-transform:uppercase;letter-spacing:.01em}
+@media (max-width:760px){html body .tn-logo{font-size:clamp(11px,calc((100vw - 122px) / 18),22px)}}
+html body .ft-logo{font-size:clamp(12px,calc((100vw - 60px) / 19.4),24px)}
